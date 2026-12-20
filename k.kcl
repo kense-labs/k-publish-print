@@ -1,6 +1,6 @@
 package {
     name = "publish_print"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1960 K 印刷出血与裁切 (行业与生态 / 内容出版)"
