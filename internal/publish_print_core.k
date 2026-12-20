@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_print_core;
 
 import std;
 
